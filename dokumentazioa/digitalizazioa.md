@@ -1,6 +1,6 @@
 ---
 layout: page
-title: digitalizazioa
+title: Digitalizazioa
 ---
 
 # Digitalizazio-plana
