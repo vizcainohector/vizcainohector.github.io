@@ -79,6 +79,11 @@ Flex-wrap, flex dauden elementuak ez direnean kabitzen ilara batean, hurrengo il
 
 ![Flexbox](markatz-lengoaia-argazkiak/flex.png)
 
+### mugikorra
+Display flex eta flex wrap erabiliz web orria mugikorran itxura polita du.
+
+![mugikorretik ikusi](markatz-lengoaia-argazkiak/mugikorra1.jpg)
+![mugikorretik ikusi](markatz-lengoaia-argazkiak/mugikorra2.jpg)
 
 ## 4. JavaScript
 
