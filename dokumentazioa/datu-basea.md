@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Sarrera
+title: Datu base
 ---
 
-# Sarrera
+# Streming plataforma
 
 # Datu-baseen Dokumentazioa — Erronka 2 (Streaming Plataforma)
 
