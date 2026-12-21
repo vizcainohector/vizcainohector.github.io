@@ -15,9 +15,9 @@ Dokumentazio honek **SISA - Erronka 2**-ko datu-basearen diseinu fisikoa, osotas
 
 Datu-basea **XAMPP**eko MySQL/MariaDB zerbitzarian sortu da. Lehenik eta behin 1. erronkan egindako diagrama hartu dugu eta hau pasa dugu "shell" bidez. Hemen jarri dugun SQL kodigoarekin egin dugu gure datu-basea, hemen hainbat taula, informazio eta erlazio egin ditugu.
 
-![E-R Diagrama](images/01_er_diagrama.png)
+![E-R Diagrama](../dokumentazioa/datu-base-argazkiak/1.png)
 
-![Diseinu erlazionala phpMyAdmin-en](images/02_diseinua_phpmyadmin.png)
+![Diseinu erlazionala phpMyAdmin-en](../dokumentazioa/datu-base-argazkiak/2.png)
 
 ---
 
@@ -151,7 +151,7 @@ CREATE TABLE Kapituluak (
 SHOW TABLES;
 ```
 
-![Sortutako taula guztiak](images/03_show_tables.png)
+![Sortutako taula guztiak](../dokumentazioa/datu-base-argazkiak/3.png)
 
 ### 1.3.2. Informazio guztia
 
@@ -167,15 +167,15 @@ SHOW COLUMNS FROM erronka2_db.plana;
 SHOW COLUMNS FROM erronka2_db.serieak;
 ```
 
-![dokumentala zutabeak](images/04_columns_dokumentala.png)
-![edukia zutabeak](images/05_columns_edukia.png)
-![erabiltzailea zutabeak](images/06_columns_erabiltzailea.png)
-![harpidetza zutabeak](images/07_columns_harpidetza.png)
-![ikusi zutabeak](images/08_columns_ikusi.png)
-![kapituloak zutabeak](images/09_columns_kapituloak.png)
-![pelikula zutabeak](images/10_columns_pelikula.png)
-![plana zutabeak](images/11_columns_plana.png)
-![serieak zutabeak](images/12_columns_serieak.png)
+![dokumentala zutabeak](../dokumentazioa/datu-base-argazkiak/4.png)
+![edukia zutabeak](../dokumentazioa/datu-base-argazkiak/5.png)
+![erabiltzailea zutabeak](../dokumentazioa/datu-base-argazkiak/6.png)
+![harpidetza zutabeak](../dokumentazioa/datu-base-argazkiak/7.png)
+![ikusi zutabeak](../dokumentazioa/datu-base-argazkiak/8.png)
+![kapituloak zutabeak](../dokumentazioa/datu-base-argazkiak/9.png)
+![pelikula zutabeak](../dokumentazioa/datu-base-argazkiak/10.png)
+![plana zutabeak](../dokumentazioa/datu-base-argazkiak/11.png)
+![serieak zutabeak](../dokumentazioa/datu-base-argazkiak/12.png)
 
 ---
 
@@ -195,30 +195,35 @@ SHOW COLUMNS FROM erronka2_db.serieak;
 | **KAPITULUAK** | 60 |
 | **IKUSI** | 2.500 (50 erabiltzaile bakoitzeko) |
 
-![phpMyAdmin taulen laburpena](images/13_phpmyadmin_taulak.png)
+![phpMyAdmin taulen laburpena](../dokumentazioa/datu-base-argazkiak/13.png)
 
 ### Taulen edukia (kapturak)
 
 1. **Dokumentala**  
-   ![Dokumentala taula](images/14_taula_dokumentala.png)
+   ![Dokumentala taula](../dokumentazioa/datu-base-argazkiak/14.png)
 2. **Edukia**  
-   ![Edukia taula](images/15_taula_edukia.png)
+   ![Edukia taula](../dokumentazioa/datu-base-argazkiak/15.png)
+   ![Edukia taula](../dokumentazioa/datu-base-argazkiak/16.png)
 3. **Erabiltzailea**  
-   ![Erabiltzailea taula](images/16_taula_erabiltzailea.png)
+   ![Erabiltzailea taula](../dokumentazioa/datu-base-argazkiak/17.png)
+   ![Erabiltzailea taula](../dokumentazioa/datu-base-argazkiak/18.png)
 4. **Harpidetza**  
-   ![Harpidetza taula](images/17_taula_harpidetza.png)
+   ![Harpidetza taula](../dokumentazioa/datu-base-argazkiak/19.png)
 5. **Ikusi**  
-   ![Ikusi taula](images/18_taula_ikusi.png)
+   ![Ikusi taula](../dokumentazioa/datu-base-argazkiak/20.png)
+   ![Ikusi taula](../dokumentazioa/datu-base-argazkiak/21.png)
+   ![Ikusi taula](../dokumentazioa/datu-base-argazkiak/22.png)
 6. **Kapituloak**  
-   ![Kapituloak taula](images/19_taula_kapituloak.png)
+   ![Kapituloak taula](../dokumentazioa/datu-base-argazkiak/23.png)
 7. **Pelikula**  
-   ![Pelikula taula](images/20_taula_pelikula.png)
+   ![Pelikula taula](../dokumentazioa/datu-base-argazkiak/24.png)
 8. **Plana**  
-   ![Plana taula](images/21_taula_plana.png)
+   ![Plana taula](../dokumentazioa/datu-base-argazkiak/25.png)
 9. **Rola**  
-   ![Rola taula](images/22_taula_rola.png)
+   ![Rola taula](../dokumentazioa/datu-base-argazkiak/26.png)
+   ![Rola taula](../dokumentazioa/datu-base-argazkiak/27.png)
 10. **Serieak**  
-    ![Serieak taula](images/23_taula_serieak.png)
+    ![Serieak taula](../dokumentazioa/datu-base-argazkiak/28.png)
 
 ---
 
@@ -236,7 +241,8 @@ INNER JOIN Kapituloak k ON e.ID_Edukia = k.ID_Edukia
 INNER JOIN Serieak s ON k.ID_Serie = s.ID_Serie;
 ```
 
-![1. kontsultaren emaitza](images/24_kontsulta_01.png)
+![1. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/29.png)
+![1. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/30.png)
 
 ### 2. Erabiltzaile bakoitzak egin dituen ikustaldi kopuru totala
 
@@ -251,7 +257,9 @@ LEFT JOIN Ikusi i ON r.ID_Rola = i.ID_Rola
 GROUP BY er.ID_Erabiltzailea, er.Izena, er.Abizena;
 ```
 
-![2. kontsultaren emaitza](images/25_kontsulta_02.png)
+![2. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/31.png)
+![2. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/32.png)
+![2. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/33.png)
 
 ### 3. Edukien zerrenda, ikustaldien arabera ordenatuta. Gehienetik gutxienera (soilik bost ikusienak)
 
@@ -267,7 +275,8 @@ ORDER BY ikustaldiak DESC
 LIMIT 5;
 ```
 
-![3. kontsultaren emaitza](images/26_kontsulta_03.png)
+![3. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/34.png)
+![3. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/35.png)
 
 ### 4. 0 ikustaldi dituzten eduki guztien zerrenda. Eduki denek ikustaldiak badauzkate, sartu ezazu eduki berri bat
 
@@ -278,7 +287,8 @@ INSERT INTO Edukia (ID_Edukia, Izenburua, Mota) VALUES (51, 'Zeru Urdina', 'Peli
 INSERT INTO Pelikula (ID_Edukia, zuzendaria, Iraupena_min) VALUES (51, 'Jon Garaño', 112);
 ```
 
-![4. kontsultaren emaitza](images/27_kontsulta_04.png)
+![4. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/36.png)
+![4. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/37.png)
 
 ### 5. Plan bakoitzeko egon diren ikustaldi kopurua
 
@@ -293,7 +303,8 @@ LEFT JOIN Ikusi i ON r.ID_Rola = i.ID_Rola
 GROUP BY p.ID_Plan, p.Mota;
 ```
 
-![5. kontsultaren emaitza](images/28_kontsulta_05.png)
+![5. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/38.png)
+![5. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/39.png)
 
 ### 6. Suskripzioa kadukatuta edo inaktibo daukaten erabiltzaileen zerrenda (halakorik ez balego, sartu beste erabiltzaile bat)
 
@@ -305,7 +316,9 @@ INNER JOIN HARPIDETZA h ON p.ID_Plan = h.ID_Plan
 WHERE h.Amaiera_data < CURDATE();
 ```
 
-![6. kontsultaren emaitza](images/29_kontsulta_06.png)
+![6. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/40.png)
+![6. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/41.png)
+![6. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/42.png)
 
 ### 7. Erabiltzaile bakoitzak suskripziotan gastatu duen diru kopuru totala azken hiru hilabetetan (ez du balio MONTH eta horrelako funtzioak erabiltzea)
 
@@ -318,7 +331,8 @@ WHERE h.Hasiera_data >= '2026-09-16'
 GROUP BY e.NAN;
 ```
 
-![7. kontsultaren emaitza](images/30_kontsulta_07.png)
+![7. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/43.png)
+![7. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/44.png)
 
 ### 8. Erabiltzaile bakoitzak suskripziotan gastatu duen diru kopuru totala, baina 20 € baino gehiago gastatu dutenak soilik
 
@@ -331,7 +345,9 @@ GROUP BY u.ID_Erabiltzailea
 HAVING SUM(p.Prezioa) > 20;
 ```
 
-![8. kontsultaren emaitza](images/31_kontsulta_08.png)
+![8. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/45.png)
+![8. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/46.png)
+![8. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/47.png)
 
 ### 9. Erabiltzaile bakoitzak suskripziotan gastatu duen diru kopuru totala, baina 20 € baino gehiago gastatu dutenak soilik eta abizena A edo B letraz hasten bada
 
@@ -345,7 +361,8 @@ GROUP BY u.ID_Erabiltzailea
 HAVING SUM(p.Prezioa) > 20;
 ```
 
-![9. kontsultaren emaitza](images/32_kontsulta_09.png)
+![9. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/48.png)
+![9. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/49.png)
 
 ### 10. Guztira gure plataforman ikusi diren minutu kopurua
 
@@ -358,7 +375,8 @@ LEFT JOIN pelikula p ON i.ID_Edukia = p.ID_Edukia
 LEFT JOIN dokumentala d ON i.ID_Edukia = d.ID_Edukia;
 ```
 
-![10. kontsultaren emaitza](images/33_kontsulta_10.png)
+![10. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/50.png)
+![10. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/51.png)
 
 ### 11. Erabiltzaile bakoitzak denera ikusi dituen minutu kopurua
 
@@ -374,7 +392,9 @@ WHERE p.ID_Edukia IS NOT NULL
 GROUP BY u.NAN, u.Izena, u.Abizena;
 ```
 
-![11. kontsultaren emaitza](images/34_kontsulta_11.png)
+![11. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/52.png)
+![11. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/53.png)
+![11. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/54.png)
 
 ### 12. Zenbat minutu egon da telebista gehien ikusi dituen erabiltzailea?
 
@@ -392,7 +412,8 @@ ORDER BY minutuak DESC
 LIMIT 1;
 ```
 
-![12. kontsultaren emaitza](images/35_kontsulta_12.png)
+![12. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/55.png)
+![12. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/56.png)
 
 ### 13. Zenbat minutu egon da telebista gutxien ikusi dituen erabiltzailea?
 
@@ -409,7 +430,8 @@ ORDER BY minutuak ASC
 LIMIT 1;
 ```
 
-![13. kontsultaren emaitza](images/36_kontsulta_13.png)
+![13. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/57.png)
+![13. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/58.png)
 
 ### 14. Zenbat eduki ezberdin ikusi ditu erabiltzaile bakoitzak?
 
@@ -426,7 +448,9 @@ LEFT JOIN Ikusi i ON r.ID_Rola = i.ID_Rola
 GROUP BY u.ID_Erabiltzailea;
 ```
 
-![14. kontsultaren emaitza](images/37_kontsulta_14.png)
+![14. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/59.png)
+![14. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/60.png)
+![14. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/61.png)
 
 ### 15. Kalkulatu ezazu zenbat ikustaldi izan diren guztira eduki motaren arabera (zenbat film ikustaldi, episodio ikustaldi...). Ez baduzu zure datubasearekin dato hori ateratzea, azaldu nola egin ahal izango zitekeen
 
@@ -437,7 +461,8 @@ LEFT JOIN Ikusi i ON e.ID_Edukia = i.ID_Edukia
 GROUP BY e.Mota;
 ```
 
-![15. kontsultaren emaitza](images/38_kontsulta_15.png)
+![15. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/62.png)
+![15. kontsultaren emaitza](../dokumentazioa/datu-base-argazkiak/63.png)
 
 ### 16. Sortu itzazu beste 5 kontsulta, gutxienez 3 taula kontsultako eta klasean landutako tresnak erabiliz (`GROUP BY`, `COUNT`, `ORDER BY`, `LEFT JOIN`, `HAVING`, `WHERE`, `LIKE`, `AND`, `OR`, `AS`, `NOT`...)
 
