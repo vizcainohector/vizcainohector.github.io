@@ -1,6 +1,7 @@
 body {
     margin: 0;
     font-family: Arial;
+    font-size: 20px;
     color: black;   
     background-image: url(argazkiak/cortina_izquierda.jpg), url(argazkiak/cortina_derecha.jpg);
     background-position: left top, right top;
