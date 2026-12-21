@@ -9,6 +9,8 @@ title: digitalizazioa
 
 Gure enpresa gai sozialei buruzko pelikulak eta telesailak eskaintzen dituen streaming plataforma txiki bat da. Plan honetan enpresa nola hobetu daitekeen azaltzen dugu.
 
+![](digitalizazioa-argazkiak/karpeta_egitura.png)
+
 ## 2. Hasierako diagnostikoa
 
 Gaur egun lau sare ditugu, Windows Server domeinu bat, datu-base bat eta 4 orriko web estatiko bat.
@@ -40,12 +42,16 @@ Gaur egun lau sare ditugu, Windows Server domeinu bat, datu-base bat eta 4 orrik
 - Kontuak hobeto babestea.
 - Erabiltzaileen datuak aztertzea.
 
+![](digitalizazioa-argazkiak/planifikazio_backlog.png)
+
 ## 5. Ekintza-lerroak eta jarduerak
 
 1. **Web dinamikoa:** erabiltzaile-kontuak eta bilatzailea sortu, datu-basearekin lotuta.
 2. **Babeskopiak kanpoan:** babeskopiak hodeian gorde eta bigarren domeinu-kontrolatzaile bat jarri.
 3. **Segurtasuna:** autentifikazio bikoitza (MFA) jarri eta VLANak erabili.
 4. **Datuen analisia:** ikustaldiak aztertu eta hileroko txostena egin.
+
+![](digitalizazioa-argazkiak/planifikazio_roadmap.png)
 
 ## 6. Inplementazio-plana
 
@@ -67,6 +73,8 @@ Gaur egun lau sare ditugu, Windows Server domeinu bat, datu-base bat eta 4 orrik
 3. Segurtasuna: sarbide-erregistroak hilero begiratu.
 4. Analisia: txostenak taldean aztertu hilero.
 
+![](digitalizazioa-argazkiak/planifikazio_board.png)
+
 ## 9. Ondorioak
 
 Gure enpresak azpiegitura ona du, baina web-a eta babeskopiak hobetu behar dira. Plan honekin enpresa seguruagoa eta erabilgarriagoa izango da.
@@ -77,3 +85,5 @@ Gure enpresak azpiegitura ona du, baina web-a eta babeskopiak hobetu behar dira.
 - Gomendio-sistema jarri.
 - Zerbitzariak hodeira pasatu.
 - Edukiak hizkuntza gehiagotan eskaini.
+
+![](digitalizazioa-argazkiak/linkak.png)
