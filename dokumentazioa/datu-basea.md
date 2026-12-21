@@ -1,3 +1,10 @@
+---
+layout: page
+title: Sarrera
+---
+
+# Sarrera
+
 # Datu-baseen Dokumentazioa — Erronka 2 (Streaming Plataforma)
 
 > **Datu-basearen izena:** `erronka2_db`
