@@ -711,3 +711,10 @@ Erronkak eskatzen duen gutxieneko datu-bolumena betetzeko (gutxienez 50 erabiltz
 
 ![1.8.2. Sortutako tablak:](images/image13.png)
 
+# Datu baseko kanpoko sarrera
+
+ - **gure taldeak kontsultak remotoki egiteko ssh erabili du**
+ - hau lortzeko lehenik ssh instalatu dugu powershell bidez eta gero kanpoko ekipo batetik konektatu gara.
+ ![ssh](images/ssh.png)
+ - .bat artxiboa script bat da automatikoki sartzen zaituena ssh ko gure datu basean.
+ ![script](images/script.png)
