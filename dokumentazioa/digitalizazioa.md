@@ -15,4 +15,4 @@ Datuak eta segurtasuna: Datu-basea eta webgunea bananduta zeuden, txostenak esku
 Gaitasun digitala: Taldearen DigComp ebaluazioa egin gabe zegoen eta dokumentazioa bateratu beharra zegoen.
 
 Plan osoa hurrengo dokumentuan kontsulta daiteke:
-<a href="Erronkaflix 5T - Digitalizazio Plana (2.erronka).pdf" target="_blank">ErronkaFlix — Digitalizazio Plana (PDF)</a
+<a href="Erronkaflix 5T - Digitalizazio Plana (2.erronka).pdf" target="_blank">ErronkaFlix — Digitalizazio Plana (PDF) </a>
